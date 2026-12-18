@@ -24,7 +24,7 @@ spec:
         seccompProfile: {type: RuntimeDefault}   #Block dangerous system calls, safe default
       containers:
         - name: mysql
-          image: karkamprashanth/project1:db
+          image: prashanthacr1555.azurecr.io/azure-vm-cicd:DB
           ports:
             - name: mysql
               containerPort: 3306
