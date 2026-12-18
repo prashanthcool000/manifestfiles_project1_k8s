@@ -39,7 +39,7 @@ spec:
 
       containers:
         - name: app
-          image: karkamprashanth/project1:app
+          image: prashanthacr1555.azurecr.io/azure-vm-cicd:app
           ports:
             - containerPort: 8080
           env:
